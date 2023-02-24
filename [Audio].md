@@ -7,7 +7,7 @@
 | NowPlaying | nowplaying, np | Shows what track is currently playing. | [0]NowPlaying | nowplaying
 | Pause | pause, stop | Pauses the audio player. Bot's activity changes may be rate limited if done rapidly. | [0]Pause | pause
 | Play | play, p, add | Adds a track to the queue. Limit of Spotify playlists is 100 at a time. Limit of Spotify albums is 50 at a time. <br><b>Sources:</b> YouTube links/playlists, Discord media links, Spotify songs/playlists/albums <br><b>File Types</b> MP3, FLAC, WAV, Matroska/WebM, MP4/M4A, OGG streams, AAC streams | [1]URL, [2++]YouTube Query | play https://www.youtube.com/watch?v=dQw4w9WgXcQ, play Cleverly Disguised Rickrolls
-| PlayNext | playnext, after | Sets the next to be played track in the queue. | [1]QueueNumber | playnext 3
+| PlayNext | playnext, after | Sets the next track to be played in the queue. | [1]QueueNumber | playnext 3
 | Queue | queue, q | Provides a list of tracks queued. | [0]Queue [1]PageNumber | queue, queue 1
 | Remove | remove, rm, r | Removes track(s) from the queue. | [1]QueueNumber | 1, ++]QueueNumbers | remove 1, remove 2 4 5
 | Return | return, ret, unskip | Returns a recently skipped track to the queue. | [1]SkippedStackNumber | return, return 1
