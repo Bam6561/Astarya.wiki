@@ -1,5 +1,3 @@
-<a name="top"></a>
-
 ## Welcome
 Welcome to the LucyferBot wiki!
 
@@ -14,4 +12,4 @@ Using the help command in chat will also bring up further documentation on these
 * [Owner](https://github.com/Bam6561/LucyferBot/wiki/Owner)
 * [Utility](https://github.com/Bam6561/LucyferBot/wiki/Utility)
 
-<p align="right"><a href="#top">Back to Top</a></p>
+<p align="right"><a href="#welcome">Back to Top</a></p>
