@@ -7,8 +7,6 @@ The bot's commands are explained in detail on this wiki.
 
 Using the help command in chat will also bring up further documentation on these commands. Type the name of the command after help to get more information on it.
 
-<p align="right"><a href="#top">Back to Top</a></p>
-
 ## Command Modules
 * [About](https://github.com/Bam6561/LucyferBot/wiki/About)
 * [Audio](https://github.com/Bam6561/LucyferBot/wiki/Audio)
