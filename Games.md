@@ -1,3 +1,7 @@
+<a name="top"></a>
+
+<p align="center"><a href="https://github.com/Bam6561/LucyferBot/wiki"> Home </a></p>
+
 ## Commands
 | Command | Aliases | Description | Arguments | Examples |
 |:--------|:--------|:------------|:----------|:---------|
@@ -6,4 +10,6 @@
 | HighOrLow | highorlow, guess | Guess whether the next number will be higher or lower! | [0]HighOrLow | highorlow |
 | Roll | roll, ring, dice, random | Dice roll and random integer generator. No arguments to roll once. One argument to roll 1-10 times. Three arguments to set who many times to roll your own custom range of minimum and maximum values. | [0]Once [1]NumberOfRolls [2]Minimum [3]Maximum | roll, roll 9, roll 7 5 100 |
 
-<p align="right"><a href="#commands">Back to Top</a></p>
+<p align="right"><a href="#top">Back to Top</a></p>
+
+<p align="center"><a href="https://github.com/Bam6561/LucyferBot/wiki"> Home </a></p>
