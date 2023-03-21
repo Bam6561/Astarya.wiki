@@ -1,4 +1,4 @@
-## Audio
+## Commands
 | Command | Aliases | Description | Arguments | Examples |
 |:--------|:--------|:------------|:----------|:---------|
 | ClearQueue | clearqueue, clear | Clears the track queue. | [0]ClearQueue | clearqueue |
