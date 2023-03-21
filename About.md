@@ -1,3 +1,7 @@
+<a name="top"></a>
+
+<p align="center"><a href="https://github.com/Bam6561/LucyferBot/wiki"> Home </a></p>
+
 ## Commands
 | Command | Aliases | Description | Arguments | Examples |
 |:--------|:--------|:------------|:----------|:---------|
@@ -6,4 +10,6 @@
 | Info | info, about | Details information about the bot and its developer. | [0]Info | info |
 | Ping | ping, ms | Responds with the response time of the bot in milliseconds. | [0]Ping | ping |
 
-<p align="right"><a href="#commands">Back to Top</a></p>
+<p align="right"><a href="#top">Back to Top</a></p>
+
+<p align="center"><a href="https://github.com/Bam6561/LucyferBot/wiki"> Home </a></p>
