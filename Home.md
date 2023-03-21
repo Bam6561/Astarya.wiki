@@ -1,5 +1,5 @@
 Welcome to the LucyferBot wiki!
 
-This wiki contains documentation on the bot's various commands. 
+The bot's commands are explained in detail on this wiki.
 
-An additional source for documentation on these commands can also be found by using the help command in chat. To provide additional details on a command, include the command name after help.
+Using the help command in chat will also bring up further documentation on these commands. Type the name of the command after help to get more information on it.
