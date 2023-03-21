@@ -1,3 +1,7 @@
+<a name="top"></a>
+
+<p align="center"><a href="https://github.com/Bam6561/LucyferBot/wiki"> Home </a></p>
+
 ## Commands
 | Command | Aliases | Description | Arguments | Examples |
 |:--------|:--------|:------------|:----------|:---------|
@@ -18,4 +22,6 @@
 | Skip | skip, s, next | Skips the currently playing track. | [0]Skip | skip |
 | Swap | swap, switch | Swaps the position of a track in queue with another. | [1]QueueNumber [2]QueueNumber | swap 2 4 |
 
-<p align="right"><a href="#commands">Back to Top</a></p>
+<p align="right"><a href="#top">Back to Top</a></p>
+
+<p align="center"><a href="https://github.com/Bam6561/LucyferBot/wiki"> Home </a></p>
