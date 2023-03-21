@@ -1,3 +1,7 @@
+<a name="top"></a>
+
+<p align="center"><a href="https://github.com/Bam6561/LucyferBot/wiki"> Home </a></p>
+
 ## Commands
 | Command | Aliases | Description | Arguments | Examples |
 |:--------|:--------|:------------|:----------|:---------|
@@ -5,4 +9,6 @@
 | Settings | settings, config | Provides information on the bot settings. | [0]Settings [1]Setting [2]True/False | settings, settings deleteinvoke true |
 | Shutdown | shutdown, nuke | Shuts the bot down. | [0]Shutdown | shutdown |
 
-<p align="right"><a href="#commands">Back to Top</a></p>
+<p align="right"><a href="#top">Back to Top</a></p>
+
+<p align="center"><a href="https://github.com/Bam6561/LucyferBot/wiki"> Home </a></p>
