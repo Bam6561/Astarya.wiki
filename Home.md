@@ -9,7 +9,7 @@
 </details>
 
 ## Welcome
-Welcome to the LucyferBot wiki!
+Welcome to the Astarya wiki!
 
 The bot's commands are explained in detail on this wiki.
 
@@ -18,10 +18,10 @@ Using the help command in chat will also bring up further documentation on these
 <p align="right"><a href="#top">Back to Top</a></p>
 
 ## Command Modules
-* [About](https://github.com/Bam6561/LucyferBot/wiki/About)
-* [Audio](https://github.com/Bam6561/LucyferBot/wiki/Audio)
-* [Games](https://github.com/Bam6561/LucyferBot/wiki/Games)
-* [Owner](https://github.com/Bam6561/LucyferBot/wiki/Owner)
-* [Utility](https://github.com/Bam6561/LucyferBot/wiki/Utility)
+* [About](https://github.com/Bam6561/AstaryaBot/wiki/About)
+* [Audio](https://github.com/Bam6561/AstaryaBot/wiki/Audio)
+* [Games](https://github.com/Bam6561/AstaryaBot/wiki/Games)
+* [Owner](https://github.com/Bam6561/AstaryaBot/wiki/Owner)
+* [Utility](https://github.com/Bam6561/AstaryaBot/wiki/Utility)
 
 <p align="right"><a href="#top">Back to Top</a></p>
