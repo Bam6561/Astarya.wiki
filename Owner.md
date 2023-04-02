@@ -11,4 +11,4 @@
 
 <p align="right"><a href="#top">Back to Top</a></p>
 
-<p align="center"><a href="https://github.com/Astarya/wiki"> Home </a></p>
+<p align="center"><a href="https://github.com/Bam6561/Astarya/wiki"> Home </a></p>
