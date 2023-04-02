@@ -5,9 +5,9 @@
 ## Commands
 | Command | Aliases | Description | Arguments | Examples |
 |:--------|:--------|:------------|:----------|:---------|
-| Delete | delete, purge, wipe | Deletes a number of recent messages. Argument provides how many (2-100). | [1]NumberOfMessagesToDelete | delete 15 |
+| Delete | delete, purge | Deletes a number of recent messages. Argument provides how amount to delete (2-100). | [1]NumberOfMessages | delete 15 |
 | Settings | settings, config | Provides information on Astarya's settings. | [0]MainMenu [1]Setting [2]True/False | settings, settings deleteinvoke, settings deleteinvoke true |
-| Shutdown | shutdown | Shuts the bot down. | [0]Shutdown | shutdown |
+| Shutdown | shutdown | Shuts Astarya down. | [0]Shutdown | shutdown |
 
 <p align="right"><a href="#top">Back to Top</a></p>
 
