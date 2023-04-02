@@ -18,10 +18,10 @@ Using the help command in chat will also bring up further documentation on these
 <p align="right"><a href="#top">Back to Top</a></p>
 
 ## Command Modules
-* [About](https://github.com/Bam6561/AstaryaBot/wiki/About)
-* [Audio](https://github.com/Bam6561/AstaryaBot/wiki/Audio)
-* [Games](https://github.com/Bam6561/AstaryaBot/wiki/Games)
-* [Owner](https://github.com/Bam6561/AstaryaBot/wiki/Owner)
-* [Utility](https://github.com/Bam6561/AstaryaBot/wiki/Utility)
+* [About](https://github.com/Bam6561/Astarya/wiki/About)
+* [Audio](https://github.com/Bam6561/Astarya/wiki/Audio)
+* [Games](https://github.com/Bam6561/Astarya/wiki/Games)
+* [Owner](https://github.com/Bam6561/Astarya/wiki/Owner)
+* [Utility](https://github.com/Bam6561/Astarya/wiki/Utility)
 
 <p align="right"><a href="#top">Back to Top</a></p>
