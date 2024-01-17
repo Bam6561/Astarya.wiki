@@ -9,7 +9,7 @@
 | Join | join, j | Joins the same voice channel as the user. | [0]Join | join |
 | Leave | leave, l, disconnect, dc | Leaves the voice channel it's in. | [0]Leave | leave |
 | Loop | loop, repeat | Loops the current track. | [0]Loop | loop |
-| Lyrics | lyrics | Finds lyrics of a song using Genius. | [1 ++]* | lyrics duck song |
+| Lyrics | lyrics | Finds lyrics of a song using Genius. | [1 ++]SongName | lyrics duck song |
 | NowPlaying | nowplaying, np | Shows what track is currently playing. | [0]NowPlaying | nowplaying |
 | Pause | pause, stop | Pauses the audio player. Astarya's activity changes may be rate limited if done rapidly. | [0]Pause | pause |
 | Play | play, p | Adds a track to the track queue. Spotify playlists are limited to the most recent 100 songs added. Spotify albums are limited to 50 songs at a time. <br>**Sources** <br>- YouTube: links/playlists <br>- Discord: media links <br>- Spotify: songs/playlists/albums <br>**File Types** <br>MP3, FLAC, WAV, Matroska/WebM, MP4/M4A, OGG streams, AAC streams | [1]URL [2 ++]YouTube Query | play https://www.youtube.com/watch?v=dQw4w9WgXcQ, play Cleverly Disguised Rickrolls |
