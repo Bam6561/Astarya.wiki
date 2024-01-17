@@ -5,7 +5,7 @@
 ## Commands
 | Command | Aliases | Description | Arguments | Examples |
 |:--------|:--------|:------------|:----------|:---------|
-| Color | color | Assigns or removes color roles from the user. | [1]#HexColor/clear | color #7EC2FE, color clear |
+| Color | color | Assigns or removes color roles from the user. Using "clean" as the server owner will remove all empty color roles. | [1]#HexColor/clear/clean | color #7EC2FE, color clear, color clean |
 | Emote | emote, emoji | Provides the mentioned custom emote as a file. Argument is the requested emote. | [1]Emote | emote :watameSnacks: |
 | Poll | poll, vote | Creates a reaction vote with up to 10 options. The options are arguments separated by commas. | [2, ++] Options | poll hot pizza, cold pizza |
 | Profile | profile, whois, user | Sends information about a user. | [[0]Self [1]Mention/UserID/<@UserId> [1+]Name/Nickname | profile, profile @Bam,  profile 204448598539239424, profile <@204448598539239424>, profile Bam, profile Bam's Nickname |
