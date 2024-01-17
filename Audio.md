@@ -12,7 +12,7 @@
 | Lyrics | lyrics | Finds lyrics of a song using Genius. | [1 ++]* | lyrics duck song |
 | NowPlaying | nowplaying, np | Shows what track is currently playing. | [0]NowPlaying | nowplaying |
 | Pause | pause, stop | Pauses the audio player. Astarya's activity changes may be rate limited if done rapidly. | [0]Pause | pause |
-| Play | play, p | Adds a track to the track queue. Spotify playlists are limited to the most recent 100 songs added. Spotify albums are limited to 50 songs at a time. <br>**Sources** <br>- YouTube: links/playlists <br>- Discord: media links <br>- Spotify: songs/playlists/albums <br>**File Types** <br>MP3, FLAC, WAV, Matroska/WebM, MP4/M4A, OGG streams, AAC streams | [1]URL [2++]YouTube Query | play https://www.youtube.com/watch?v=dQw4w9WgXcQ, play Cleverly Disguised Rickrolls |
+| Play | play, p | Adds a track to the track queue. Spotify playlists are limited to the most recent 100 songs added. Spotify albums are limited to 50 songs at a time. <br>**Sources** <br>- YouTube: links/playlists <br>- Discord: media links <br>- Spotify: songs/playlists/albums <br>**File Types** <br>MP3, FLAC, WAV, Matroska/WebM, MP4/M4A, OGG streams, AAC streams | [1]URL [2 ++]YouTube Query | play https://www.youtube.com/watch?v=dQw4w9WgXcQ, play Cleverly Disguised Rickrolls |
 | PlayNext | playnext, after | Sets the next track to be played in the track queue. | [1]QueueNumber | playnext 3 |
 | Queue | queue, q | Provides a list of tracks queued. | [0]Queue [1]PageNumber | queue, queue 1 |
 | Remove | remove, r | Removes track(s) from the track queue. | [1]QueueNumber [1 ++]QueueNumbers | remove 1, remove 2 4 5 |
