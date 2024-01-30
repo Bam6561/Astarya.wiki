@@ -16,7 +16,7 @@
 | PlayNext | playnext, after | Sets the next track to be played in the track queue. | [1]QueueNumber | playnext 3 |
 | Queue | queue, q | Provides a list of tracks queued. | [0]Queue [1]PageNumber | queue, queue 1 |
 | Remove | remove, r | Removes track(s) from the track queue. | [1]QueueNumber [1 ++]QueueNumbers | remove 1, remove 2 4 5 |
-| Return | return, ret | Returns a recently skipped track to the track queue. | [1]SkippedStackNumber | return, return 1 |
+| Return | return, ret | Returns a recently skipped track to the track queue. | [1]SkippedTrackNumber | return, return 1 |
 | SearchTrack | searchtrack, search, st | Searches for a track to be added to the track queue. | [1 ++]YouTubeQuery -> [1]SearchResultNumber | search towa pallete |
 | SetPosition | setposition, setpos | Sets the position of the currently playing track. `:` separates the time types from hours:minutes:seconds. | [1]TimeString | setposition 15-, setposition 2:30 |
 | Shuffle | shuffle, mix | Shuffles the track queue. | [0]Shuffle | shuffle |
